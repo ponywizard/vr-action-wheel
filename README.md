@@ -8,7 +8,11 @@ The wheel takes over the left stick click and wrist menu gestures. The controlle
 
 ## Install or upgrade
 
-Open **Settings → Mods → Open mods folder**, place the wheel pack there and restart. If upgrading from the combined 0.4.0 playtest, replace the old wheel pack. Install VR Interaction Fixes alongside it to retain the menu, inventory and carry fixes. Both packs can be switched independently in Settings → Mods after a restart.
+1. Download **vr_action_wheel.pck** from the [latest wheel release](https://github.com/ponywizard/vr-action-wheel/releases/latest).
+2. In the game, open **Settings → Mods → Open mods folder** and put the pack there. If you have the combined 0.4.0 playtest, replace its pack.
+3. Restart the game. Click the left stick to open the wheel.
+
+For **Pick up**, **Bridal carry**, and **Put down** on the Ponies menu, also install [VR Interaction Fixes](https://github.com/ponywizard/vr-interaction-fixes/releases/latest). The wheel works on its own, and you can switch each mod independently in **Settings → Mods**.
 
 ## Add an action
 
