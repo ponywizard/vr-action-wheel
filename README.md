@@ -29,7 +29,7 @@ Use a unique, namespaced string ID, a short label and a zero-argument Callable. 
 
 ## Build and check
 
-The 0.5.0 standalone sources come from the 0.4.0 playtest at game commit `ceeeb442`. Run these commands from this repository, with the matching game source checkout and Linux export selected in your shell.
+The standalone wheel comes from the 0.4.0 playtest at game commit `ceeeb442`. Version 0.5.1 moves its wrist gesture overrides onto the wrist script so VR Interaction Fixes can handle item grabs while the briefcase is open. Run these commands from this repository, with the matching game source checkout and Linux export selected in your shell.
 
 ```sh
 python3 tools/build_pack.py --game-source "$GAME_SOURCE" --godot "$GAME_EXPORT/HomeEquestria.x86_64"

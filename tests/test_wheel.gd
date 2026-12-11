@@ -211,6 +211,8 @@ func quick_slots_check(entry: Node) -> void:
 	var gear: Node3D = load("res://world/inventory/briefcase_inventory.gd").new()
 	for node: Node in [camera, body, right, gear]: rig.add_child(node)
 	gear.setup(camera, body, null, null, null, right)
+	if root.get_node("Mods").is_active("vr_interaction_fixes"):
+		check(gear.grab_router.get_script() == load("res://world/inventory/grab_router.gd"), "briefcase uses the installed grab router with both VR mods")
 	var pose := Transform3D(Basis.IDENTITY, Vector3(0.3, 1.2, -0.5))
 	var sample := {"active": true, "pose": pose, "aim": pose}
 	gear.set_hand_input("right", sample)
